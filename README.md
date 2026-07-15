@@ -5,7 +5,7 @@
 - 🔭 Currently: ...
 - 🧠 Into: ML systems, computer architecture,image processing, robotics, GPU/hardware-software co-design
   
-- 🌐 Site: [yourusername.github.io](https://yourusername.github.io)
+- 🌐 Site: [KabilanT1.github.io](https://KabilanT1.github.io)
 - 📫 Reach me: kingkabslocked@gmail.com
 
 and I run Arch (btw).
